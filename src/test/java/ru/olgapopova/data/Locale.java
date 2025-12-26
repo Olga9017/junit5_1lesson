@@ -1,5 +1,5 @@
 package ru.olgapopova.data;
 
-public enum locale {
+public enum Locale {
     Ru, En
 }

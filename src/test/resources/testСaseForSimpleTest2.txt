@@ -1,0 +1,32 @@
+№1 SimpleTest2argumentsDataProviders
+0) TEST DATA: [
+    ["Selenide", "лаконичные и стабильные UI тесты на Java"]
+    ["Allure framework", "Allure Framework · GitHub"]
+    ]
+ 1) TITLE: В первом результате выдачи для TEST DATA[0] должен отображаться текст TEST DATA[1]
+ 2) PRIORITY / SEVERITY
+ 3*) PRECONDITIONS: Открыть браузер Chrome, открыта главная страница ya.ru
+
+ 4) STEPS
+ - В поле поиска ввести TEST DATA[0]
+ - Нажать кнопку "Найти"
+
+ 5) EXPECTED RESULT
+ - В поисковой выдаче яндекса в первом результате отображается текст TEST DATA[1]
+
+
+ №2 SelenideLocaleWebTest
+ 0) TEST DATA: [
+     ["Ru", ["С чего начать?", "Док", "ЧАВО", "Блог", "Javadoc", "Пользователи", "Отзывы"]]
+     ["En", ["Quick start", "Docs", "FAQ", "Blog", "Javadoc", "Users", "Quotes"]]
+     ]
+  1) TITLE: Для локали TEST DATA[0] на сайте https://selenide.org/ должен отображаться список кнопок TEST DATA[1]
+  2) PRIORITY / SEVERITY
+
+  4) STEPS
+  - Открыть браузер Chrome
+  - Открыть сайт https://ru.selenide.org/
+  - В поле поиска ввести TEST DATA[0]
+
+  5) EXPECTED RESULT
+  - на сайте для выбранной локали должен отображаться список кнопок TEST DATA[1]
